@@ -1,0 +1,4 @@
+Classify the following customer support message into a category and priority level, and write a brief response.
+
+Customer message:
+"{{customer_message}}"
